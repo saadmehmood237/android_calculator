@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F5F5</color>
+    <color name="display_text">#1A1A1A</color>
+    <color name="btn_number_bg">#FFFFFF</color>
+    <color name="btn_number_text">#1A1A1A</color>
+    <color name="btn_operator_bg">#FFB74D</color>
+    <color name="btn_operator_text">#1A1A1A</color>
+    <color name="btn_equals_bg">#4CAF50</color>
+    <color name="btn_equals_text">#FFFFFF</color>
+    <color name="btn_clear_bg">#F44336</color>
+    <color name="btn_clear_text">#FFFFFF</color>
+    <color name="btn_ac_bg">#64B5F6</color>
+    <color name="btn_ac_text">#1A1A1A</color>
+    <color name="toolbar_text">#1A1A1A</color>
+</resources>

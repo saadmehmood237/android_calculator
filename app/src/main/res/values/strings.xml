@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="display_default">0</string>
+    <string name="error">Error</string>
+
+    <string name="btn_ac">AC</string>
+    <string name="btn_c">C</string>
+    <string name="btn_sign_toggle">+/−</string>
+    <string name="btn_percent">%</string>
+    <string name="btn_divide">÷</string>
+    <string name="btn_multiply">×</string>
+    <string name="btn_subtract">−</string>
+    <string name="btn_add">+</string>
+    <string name="btn_equals">=</string>
+    <string name="btn_decimal">.</string>
+
+    <string name="cd_calculate_icon">Calculator icon</string>
+    <string name="cd_display">Calculator result</string>
+</resources>
